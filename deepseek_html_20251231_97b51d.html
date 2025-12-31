@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة عبد الرحمن عاصم التعليمية | نظام تعليمي متكامل</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <div class="logo-icon">ع.ع</div>
+            <div class="logo-text">منصة عبد الرحمن عاصم</div>
+        </a>
+        
+        <div class="nav-links">
+            <a href="#home" class="nav-link">الرئيسية</a>
+            <a href="#features" class="nav-link">المميزات</a>
+            <a href="#subjects" class="nav-link">المواد</a>
+            <a href="#dashboard" class="nav-link">لوحة التحكم</a>
+            <a href="#" class="nav-link" onclick="openAnalyticsDashboard()">التقارير</a>
+            <a href="#" class="btn btn-secondary" onclick="showLoginModal()">
+                <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero animate-fade-in">
+        <h1 class="hero-title">
+            المنصة التعليمية الذهبية
+            <br>
+            لعبد الرحمن عاصم
+        </h1>
+        
+        <p class="hero-subtitle">
+            نظام متكامل لإدارة المواد الدراسية، الملفات، الروابط، الأسئلة، والدرجات
+            في واجهة فاخرة واحترافية تعمل كموقع ويب كامل
+        </p>
+        
+        <div class="hero-buttons">
+            <a href="#features" class="btn btn-primary">
+                <i class="fas fa-rocket"></i> ابدأ الآن
+            </a>
+            <a href="#dashboard" class="btn btn-secondary">
+                <i class="fas fa-eye"></i> عرض التجربة
+            </a>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2 class="section-title animate-slide-up">مميزات المنصة</h2>
+        
+        <div class="features-grid">
+            <div class="feature-card animate-slide-up" style="animation-delay: 0.1s;">
+                <div class="feature-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3 class="feature-title">إدارة المواد الدراسية</h3>
+                <p class="feature-desc">
+                    تنظيم المواد في واجهة فاخرة مع إحصائيات مفصلة لكل مادة
+                    وإمكانية إضافة مواد جديدة بسهولة
+                </p>
+            </div>
+            
+            <div class="feature-card animate-slide-up" style="animation-delay: 0.2s;">
+                <div class="feature-icon">
+                    <i class="fas fa-folder"></i>
+                </div>
+                <h3 class="feature-title">نظام الملفات المتكامل</h3>
+                <p class="feature-desc">
+                    رفع وتنظيم الملفات الدراسية، العروض التقديمية، الملخصات،
+                    والواجبات مع دعم جميع الصيغ
+                </p>
+            </div>
+            
+            <div class="feature-card animate-slide-up" style="animation-delay: 0.3s;">
+                <div class="feature-icon">
+                    <i class="fas fa-link"></i>
+                </div>
+                <h3 class="feature-title">روابط الشرح والمصادر</h3>
+                <p class="feature-desc">
+                    حفظ وتنظيم روابط فيديوهات الشرح، المواقع التعليمية،
+                    المصادر الإضافية، والقنوات المتخصصة
+                </p>
+            </div>
+            
+            <div class="feature-card animate-slide-up" style="animation-delay: 0.4s;">
+                <div class="feature-icon">
+                    <i class="fas fa-question-circle"></i>
+                </div>
+                <h3 class="feature-title">بنك الأسئلة والواجبات</h3>
+                <p class="feature-desc">
+                    إدارة الأسئلة، الواجبات، التمارين، والإمتحانات
+                    مع إمكانية التصنيف حسب المستوى والصعوبة
+                </p>
+            </div>
+            
+            <div class="feature-card animate-slide-up" style="animation-delay: 0.5s;">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="feature-title">نظام الدرجات والتقارير</h3>
+                <p class="feature-desc">
+                    متابعة الدرجات، الإحصائيات، التقارير الشهرية،
+                    ومقارنة الأداء مع المتابعة الذكية للتقدم
+                </p>
+            </div>
+            
+            <div class="feature-card animate-slide-up" style="animation-delay: 0.6s;">
+                <div class="feature-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3 class="feature-title">التعليقات والمناقشات</h3>
+                <p class="feature-desc">
+                    نظام تعليقات ومناقشات لكل مادة، إمكانية طرح الأسئلة،
+                    الإجابة على استفسارات الزملاء، ومشاركة الملاحظات
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Subjects Section -->
+    <section id="subjects" class="subjects">
+        <h2 class="section-title">المواد الدراسية</h2>
+        
+        <div class="subjects-grid">
+            <div class="subject-card" onclick="showSubjectDetails('الرياضيات')">
+                <div class="subject-icon">
+                    <i class="fas fa-calculator"></i>
+                </div>
+                <h3>الرياضيات</h3>
+                <p>الجبر، التفاضل، التكامل، الهندسة</p>
+            </div>
+            
+            <div class="subject-card" onclick="showSubjectDetails('الفيزياء')">
+                <div class="subject-icon">
+                    <i class="fas fa-atom"></i>
+                </div>
+                <h3>الفيزياء</h3>
+                <p>الميكانيكا، الكهرباء، المغناطيسية</p>
+            </div>
+            
+            <div class="subject-card" onclick="showSubjectDetails('الكيمياء')">
+                <div class="subject-icon">
+                    <i class="fas fa-flask"></i>
+                </div>
+                <h3>الكيمياء</h3>
+                <p>العضوية، الغير عضوية، التحليلية</p>
+            </div>
+            
+            <div class="subject-card" onclick="showSubjectDetails('الأحياء')">
+                <div class="subject-icon">
+                    <i class="fas fa-dna"></i>
+                </div>
+                <h3>الأحياء</h3>
+                <p>الخلية، الوراثة، التشريح</p>
+            </div>
+            
+            <div class="subject-card" onclick="showSubjectDetails('الإنجليزية')">
+                <div class="subject-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <h3>الإنجليزية</h3>
+                <p>قواعد، محادثة، قراءة، كتابة</p>
+            </div>
+            
+            <div class="subject-card" onclick="showSubjectDetails('البرمجة')">
+                <div class="subject-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>البرمجة</h3>
+                <p>Python, JavaScript, Algorithms</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Dashboard Preview -->
+    <section id="dashboard" class="dashboard-preview">
+        <h2 class="section-title">لوحة التحكم الرئيسية</h2>
+        
+        <div class="dashboard-image">
+            <div class="dashboard-content">
+                <div class="dashboard-stats">
+                    <div class="stat-box">
+                        <div class="stat-header">
+                            <h3>الرياضيات</h3>
+                            <span class="stat-percentage">96%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 96%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-box">
+                        <div class="stat-header">
+                            <h3>الفيزياء</h3>
+                            <span class="stat-percentage">88%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="recent-files">
+                    <h3>أحدث الملفات</h3>
+                    <div class="files-grid">
+                        <div class="file-item">
+                            <i class="fas fa-file-pdf"></i>
+                            <div>ملخص الجبر</div>
+                        </div>
+                        <div class="file-item">
+                            <i class="fas fa-file-word"></i>
+                            <div>تمارين تفاضل</div>
+                        </div>
+                        <div class="file-item">
+                            <i class="fas fa-file-alt"></i>
+                            <div>نماذج امتحانات</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dashboard-actions">
+                    <button class="btn btn-primary" onclick="showAddSubjectModal()">
+                        <i class="fas fa-plus"></i> إضافة مادة جديدة
+                    </button>
+                    <button class="btn btn-secondary" onclick="showFileManager()">
+                        <i class="fas fa-download"></i> إدارة الملفات
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-logo">
+            منصة عبد الرحمن عاصم التعليمية
+        </div>
+        
+        <p class="footer-text">
+            منصة تعليمية متكاملة تجمع بين التميز الأكاديمي والتصميم الفاخر
+            في واجهة ويب حديثة تعمل على جميع الأجهزة
+        </p>
+        
+        <div class="footer-links">
+            <a href="#home" class="footer-link">الرئيسية</a>
+            <a href="#features" class="footer-link">المميزات</a>
+            <a href="#subjects" class="footer-link">المواد</a>
+            <a href="#dashboard" class="footer-link">لوحة التحكم</a>
+            <a href="#" class="footer-link">تواصل معنا</a>
+            <a href="#" class="footer-link">الشروط والأحكام</a>
+        </div>
+        
+        <div class="social-links">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        
+        <div class="copyright">
+            © 2024 منصة عبد الرحمن عاصم التعليمية. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+    
+    <!-- Chat Button -->
+    <button id="openChatBtn" class="chat-button">
+        <i class="fas fa-comments"></i>
+        <span id="unreadCount" class="unread-badge">0</span>
+    </button>
+    
+    <!-- Chat Interface -->
+    <div id="chatInterface" class="chat-interface">
+        <div class="chat-header">
+            <h4><i class="fas fa-comments"></i> الدردشة</h4>
+            <button id="closeChatBtn" class="close-chat">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="chat-container">
+            <div class="chat-rooms">
+                <div id="roomsList" class="rooms-list">
+                    <!-- سيتم ملؤها ديناميكياً -->
+                </div>
+            </div>
+            
+            <div class="chat-main">
+                <div class="room-info">
+                    <h5 id="currentRoomName">اختر غرفة</h5>
+                    <div id="onlineCount">0 متصل</div>
+                </div>
+                
+                <div id="messagesArea" class="messages-area">
+                    <!-- الرسائل ستظهر هنا -->
+                </div>
+                
+                <div class="message-input-container">
+                    <input type="text" id="messageInput" placeholder="اكتب رسالتك...">
+                    <button id="sendMessageBtn" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div id="typingIndicator" class="typing-indicator">
+                    <i class="fas fa-pencil-alt"></i> <span id="typingUser"></span> يكتب...
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Analytics Dashboard -->
+    <div id="analyticsDashboard" class="analytics-dashboard">
+        <div class="analytics-container">
+            <div class="analytics-header">
+                <h2><i class="fas fa-chart-line"></i> لوحة التحليلات والتقارير</h2>
+                <button id="closeAnalytics" class="close-analytics">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <!-- ملخص سريع -->
+            <div class="stats-grid">
+                <div class="stat-card stat-math">
+                    <div class="stat-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="stat-value" id="totalSubjects">0</div>
+                    <div class="stat-label">المقررات</div>
+                </div>
+                
+                <div class="stat-card stat-physics">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-value" id="averageGrade">0%</div>
+                    <div class="stat-label">المعدل العام</div>
+                </div>
+                
+                <div class="stat-card stat-chemistry">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-value" id="studyHours">0</div>
+                    <div class="stat-label">ساعات الدراسة</div>
+                </div>
+                
+                <div class="stat-card stat-biology">
+                    <div class="stat-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <div class="stat-value" id="completionRate">0%</div>
+                    <div class="stat-label">معدل الإنجاز</div>
+                </div>
+            </div>
+            
+            <!-- مخططات -->
+            <div class="charts-container">
+                <div class="chart-box">
+                    <h3><i class="fas fa-chart-bar"></i> توزيع الدرجات</h3>
+                    <canvas id="gradeChart"></canvas>
+                </div>
+                
+                <div class="chart-box">
+                    <h3><i class="fas fa-chart-pie"></i> التقدم الدراسي</h3>
+                    <canvas id="progressChart"></canvas>
+                </div>
+            </div>
+            
+            <!-- التقارير الشهرية -->
+            <div class="monthly-report">
+                <h3><i class="fas fa-calendar-alt"></i> التقرير الشهري</h3>
+                
+                <div class="report-controls">
+                    <select id="monthSelect">
+                        <option value="">اختر الشهر</option>
+                    </select>
+                    
+                    <select id="yearSelect">
+                        <option value="">اختر السنة</option>
+                    </select>
+                    
+                    <button id="generateReport" class="btn btn-primary">
+                        <i class="fas fa-file-download"></i> إنشاء التقرير
+                    </button>
+                </div>
+                
+                <div id="monthlyReport" class="report-content">
+                    <!-- سيتم ملؤها ديناميكياً -->
+                </div>
+            </div>
+            
+            <!-- التوصيات -->
+            <div class="recommendations">
+                <h3><i class="fas fa-lightbulb"></i> توصيات الذكاء الاصطناعي</h3>
+                <div id="recommendationsList" class="recommendations-list">
+                    <!-- سيتم ملؤها ديناميكياً -->
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
